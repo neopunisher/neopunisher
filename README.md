@@ -1,3 +1,5 @@
+![Carter Cole](.github/banner.png)
+
 # Hi, I'm Carter Cole 👋
 
 Programmer in Houston, Texas. I write software for a living and build hardware for the fun of it.
