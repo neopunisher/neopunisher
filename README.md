@@ -19,8 +19,9 @@ I take on client work in three areas. Details and contact are on [cartercole.com
 
 ## Hackathons
 
-5 hackathons, 6 projects on [Devpost](https://devpost.com/Carter6748C).
+Two hackathon wins: Core Explorer Kit on [Devpost](https://devpost.com/Carter6748C), and GiveSwipe at [Nut November 2026](https://nutnovember.org/#winners).
 
+- 🥇 [**GiveSwipe**](https://giveswipe.cartercole.net): swipe right to give a nickel to charity, paid out in Cashu ecash. *Winner, Freshly Minted Nut (best first-time contributor), [Nut November 2026](https://nutnovember.org/#winners).* [Code](https://github.com/CarterCole/giveswipe)
 - 🥇 [**Core Explorer Kit**](https://devpost.com/software/core-explorer-kit): a data science toolkit for reviewing Bitcoin Core, with automated local deployment. *Winner.*
 - [**/dev/llm**](https://devpost.com/software/dev-llm-on-qnx-8-0): an LLM server running beside a 1 kHz robot-arm servo on QNX 8.0 without missing a deadline.
 - [**ruckig-qnx**](https://devpost.com/software/ruckig-qnx-jerk-limited-robot-motion-on-qnx-8-0): a QNX 8.0 port of the Ruckig trajectory generator for jerk-limited 6-axis arm motion.
@@ -30,6 +31,7 @@ I take on client work in three areas. Details and contact are on [cartercole.com
 
 ## Live projects
 
+- [giveswipe.cartercole.net](https://giveswipe.cartercole.net): swipe to give to verified charities, Nut November 2026 winner
 - [leads.cartercole.net](https://leads.cartercole.net): public-records business explorer
 - [kb.cartercole.net](https://kb.cartercole.net): OWL vocabularies, skill tree and concept map
 - [quant.cartercole.net](https://quant.cartercole.net): quant tools
